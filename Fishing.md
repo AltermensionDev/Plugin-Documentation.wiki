@@ -82,4 +82,4 @@
 <br />![](https://cdn.discordapp.com/attachments/860874523405975562/871691935662882826/unknown.png)
 ### 釣魚等級需求
 <br />玩家的釣魚等級必須大於此這個數值 才可使用此物品
-<br />![](https://cdn.discordapp.com/attachments/860874523405975562/871691935662882826/unknown.png)
+<br />![](https://media.discordapp.net/attachments/860874523405975562/871692000850759700/unknown.png)
