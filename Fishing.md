@@ -69,17 +69,17 @@
 <br />所有素質名稱代定 我很不會取名
 <br />此插件新增了4種釣魚相關的素質
 ### 釣魚力量
-提升每次拉勾消耗魚的力氣
+<br />提升每次拉勾消耗魚的力氣
 ![](https://media.discordapp.net/attachments/860874523405975562/871690971153313822/unknown.png)
-### 釣魚經驗
-提升釣魚經驗的獲取量
+<br />## 釣魚經驗
+<br />提升釣魚經驗的獲取量
 ![](https://cdn.discordapp.com/attachments/860874523405975562/871691325064486932/unknown.png)
-###深海巨獸
+<br />##深海巨獸
 提升釣中怪物的機率
 ![](https://cdn.discordapp.com/attachments/860874523405975562/871691684466004018/unknown.png)
-###魚餌
+<br />##魚餌
 減少釣魚的等待時間
 ![](https://cdn.discordapp.com/attachments/860874523405975562/871691935662882826/unknown.png)
-###釣魚等級需求
-玩家的釣魚等級必須大於此這個數值 才可使用此物品
+<br />##釣魚等級需求
+<br />玩家的釣魚等級必須大於此這個數值 才可使用此物品
 ![](https://cdn.discordapp.com/attachments/860874523405975562/871691935662882826/unknown.png)
