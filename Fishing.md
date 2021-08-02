@@ -5,7 +5,8 @@
 <br />魚上鉤後會開始拉鋸戰 如圖:
 <br />上面那條是魚的力氣 會隨時間增加
 <br />玩家每次拉鉤（有冷卻）
-<br />魚的力氣會減少 減少幅度由mmoitems的FISHING_POWER決定
+<br />魚的力氣會減少 減少幅度由`MMOITEMS`的`FISHING_POWER`決定(底下會介紹
+
 ![](https://media.discordapp.net/attachments/860874523405975562/871683348349726770/unknown.png?width=1440&height=599)
 
 魚的力氣歸零後 會有2種結果
